@@ -1,5 +1,5 @@
 """
-PySock - Python Socket Connection Manager
+Sockman - Python Socket Connection Manager
 
 A robust, flexible socket connection manager for Python applications.
 """

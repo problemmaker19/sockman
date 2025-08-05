@@ -1,2 +1,2 @@
-# py-sock
+# sockman
 Library for managing python socket

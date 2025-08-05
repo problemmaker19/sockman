@@ -10,7 +10,7 @@ from timeit import default_timer as timer
 
 
 class Connection:
-    def __init__(self, manager: 'Socket_manager', host: str, id: int, port: int):
+    def __init__(self, manager, host: str, id: int, port: int):
         self.id = id
         self._manager = manager
         self.should_run: bool = False
